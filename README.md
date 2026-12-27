@@ -44,6 +44,8 @@
 
 🍻 **[Racha](https://github.com/IsabelaaTeixeira/racha)**: divide a conta do bar e gera o Pix de cada um. No ar em [racha.dev](https://racha.dev).
 
+🗼 **[Atalaia](https://github.com/IsabelaaTeixeira/atalaia)**: plataforma de deploy em Kubernetes. Um teste derruba o banco e segue a falha do alerta até o log. Ainda em construção.
+
 🛡️ **[Detector de invasões](https://github.com/IsabelaaTeixeira/ids-ml)**: pega 99% dos ataques que já conhecia e 38% dos que nunca viu.
 
 🎙️ **[Anti-Fake-Voice](https://github.com/IsabelaaTeixeira/ANTI-FAKE-VOICE)**: acha voz clonada em ligação. Fiz com Michelle Alves Silva e João Gabriel Marques Pineli Chaveiro.
