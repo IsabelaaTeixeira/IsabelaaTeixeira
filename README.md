@@ -42,6 +42,8 @@
 
 ### ├──📂 projetos
 
+🍻 **[Racha](https://github.com/IsabelaaTeixeira/racha)**: divide a conta do bar e gera o Pix de cada um. No ar em [racha.dev](https://racha.dev).
+
 🛡️ **[Detector de invasões](https://github.com/IsabelaaTeixeira/ids-ml)**: pega 99% dos ataques que já conhecia e 38% dos que nunca viu.
 
 🎙️ **[Anti-Fake-Voice](https://github.com/IsabelaaTeixeira/ANTI-FAKE-VOICE)**: acha voz clonada em ligação. Fiz com Michelle Alves Silva e João Gabriel Marques Pineli Chaveiro.
@@ -51,8 +53,6 @@
 🔓 **[Hacking para leigos](https://github.com/IsabelaaTeixeira/Campus-Party-Labs)**: os laboratórios que quebrei ao vivo na Campus Party.
 
 🍑 **[Goianinha](https://github.com/IsabelaaTeixeira/Compiladores)**: um compilador feito do zero, em C++.
-
-🍻 **Racha**: divide a conta do bar e gera o Pix. Ainda em construção.
 
 ### └──📂 contato
 
